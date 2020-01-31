@@ -2,7 +2,7 @@
 
 (#TheTingsNetwork #Cayenne #Temperatur #Humidity #Arduino )
 
-### TTN-Node for precise temperature and humidity measurements, with installed firmware. Easy configuring TTN-Credentials over Serial port with FTDI-Adapter#
+### TTN-Node for precise temperature and humidity measurements, with installed firmware. Easy configuring TTN-Credentials over Serial port with FTDI-Adapter###
 
 # Introduction
 
@@ -12,9 +12,15 @@ I have written a Arduino-Sketch for the node with sends the temperature and humi
 The sketch is generic, the configuration of the individuell TTN-config (DevEUI, AppEUI, AppKey) is quit simple by connecting the Node with an FTDI-Adapter to the PC.
 
 
-
 # The Arduino Sketch / the Arduino IDE
 TBD: Sketch-Description  
+
+# The Hardware
+
+###ISCP-Port 
+###DIP-Switches
+###Power
+###FTDI-Port (link to buy); for configuring or upload new sketch (Arudino Duelmilanavo 328p)
 
 
 # Visualize in cayenne
