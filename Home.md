@@ -1,4 +1,4 @@
-# This is DRAFT!! #
+#DRAFT!! LoRaWAN - The Things Network Node TTN - easy to config
 
 (#TheThingsNetwork Node #Temperatur #Humidity #Generic Sketch #Easy configuration #Arduino #Generic Sketch #Cayenne #InfluxDB #Grafana #Node Red)
 
