@@ -14,14 +14,14 @@ The sketch is generic, the configuration of the individuell TTN-config (DevEUI, 
 
 If you open the enclosure you see the PCB with the compontents show in picture xxxx.
 
-##Power:
+## Power:
 Use the Micro-USB-Port for powering the node. This port is only for Power, no connection over this Port is possible.
 
-##FTDI-Port 
+## FTDI-Port: 
 If you want use the build-in firmware and want to configure your TTN-Data, you must use an FTDI-Adapter (USB to serial) and connect it to the FTDI-Port as shown in picture xxxx
 (link to buy); for configuring or upload new sketch (Arudino Duelmilanavo 328p)
 
-##ISCP-Port:
+## ISCP-Port:
 If you want to burn another bootloader you find a ISCP-Port on the PCB. If you use the ISCP-Port you first must change the default setting of the two DIP-Switches.
 
 Using ISCP: Put the 3 Switches from S2 (left) to "On", and the 3 Switches from S1to (right)  "off"
