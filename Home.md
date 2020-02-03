@@ -16,7 +16,7 @@ The sketch is generic, the configuration of the individuell TTN-config (DevEUI, 
 
 # The Hardware 
 
-If you open the enclosure you see the PCB with the compontents show in picture xxxx.
+If you open the enclosure you see the PCB with the compontents show in picture.
 
 ## Power:
 Use the Micro-USB-Port for powering the node. This port is only for Power, no connection over this Port is possible.
