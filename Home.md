@@ -1,32 +1,57 @@
 # DRAFT #
 
-(#TheTingsNetwork #Cayenne #Temperatur #Humidity #Arduino )
+(#TheThingsNetwork Node #Temperatur #Humidity #Generic Sketch #Easy configuration #Arduino #Generic Sketch #Cayenne #InfluxDB #Grafana #Node Red)
 
-### TTN-Node for precise temperature and humidity measurements, with installed firmware. Easy configuring TTN-Credentials over Serial port with FTDI-Adapter###
+### TTN-Node for precise temperature and humidity measurements, with installed firmware. ###Easy configuring### TTN-Credentials over Serial port with FTDI-Adapter###
 
 # Introduction
 
-I have built a TTN-Node (TheThingsNetwork) to measure temperature and humidity. The microcontroller is a ATmEGA 328P-AU and the radio for transmitt to the Network is a RFM95W. The Node comes with a suitable enclosure as you can see on the picture. You can find the Eagle-Files from the PCB  [here.](https://github.com/jossiTech/TTN-Node-P4/tree/master/Eagle-Files). 
+I have built a TTN-Node (TheThingsNetwork) to measure temperature and humidity. The microcontroller is a ATmEGA 328P-AU and the radio for transmitting to the Network is a RFM95W. The Node comes with a suitable enclosure as you can see on the picture. You can find the Eagle-Files from the PCB  [here.](https://github.com/jossiTech/TTN-Node-P4/tree/master/Eagle-Files).
 
-I have written a Arduino-Sketch for the node with sends the temperature and humidity to the Things Network in Cayenne-Format, so you can easily continuy to process the values, e.g visualisation in Grafana. 
+I have written a Arduino-Sketch for the node with sends the temperature and humidity to the Things Network in Cayenne-Format, so you can easily continuy to process the values, e.g visualisation in Grafana.
 The sketch is generic, the configuration of the individuell TTN-config (DevEUI, AppEUI, AppKey) is quit simple by connecting the Node with an FTDI-Adapter to the PC.
 
 
-# The Arduino Sketch / the Arduino IDE
-TBD: Sketch-Description  
+# The Arduino Sketch / the Arduino IDE #
+TBD: Sketch-Description
 
-# The Hardware
+# The Hardware 
 
-###ISCP-Port 
-###DIP-Switches
-###Power
-###FTDI-Port (link to buy); for configuring or upload new sketch (Arudino Duelmilanavo 328p)
+If you open the enclosure you see the PCB with the compontents show in picture xxxx.
+
+##Power:
+Use the Micro-USB-Port for powering the node. This port is only for Power, no connection over this Port is possible.
+
+##FTDI-Port 
+If you want use the build-in firmware and want to configure your TTN-Data, you must use an FTDI-Adapter (USB to serial) and connect it to the FTDI-Port as shown in picture xxxx
+(link to buy); for configuring or upload new sketch (Arudino Duelmilanavo 328p)
+
+##ISCP-Port:
+If you want to burn another bootloader you find a ISCP-Port on the PCB. If you use the ISCP-Port you first must change the default setting of the two DIP-Switches.
+
+Using ISCP: Put the 3 Switches from S2 (left) to "On", and the 3 Switches from S1to (right)  "off"
+Normal Operatin: Put the 3 Switches form S1 (right) to "On", and the 3 Switches from S2 (left) to "off"
+
+# Configure the Node 
+
+create a device in "The Things Netowork"-Console. Use OTAA, not ABP. 
+<BILDER>
+Then confiugure to use cayenne-LPP dataformat. This is the format the node will send, it is much easier to process the data in this format.
+<BILD>
+open the enclosure of the node with the 2 screws (without this the FTDI-Adapter will not fit). Use a FTDI-Connector to configure DevEUI, APPEUI and APPkey in the Node. It is importend to tell the FTDI-Adapter to operate at 3.3V. This is usally done by a Jumper on the Adapter
+Then connect the FTDI-Adapter with USB to a PC and plug it on the FTDI-Adapter on the board. Use the right direction as shown in >PICTURE>. Don´t plug the USB-Power from the Node, it get´s the nessasary power from the FTDI-Adapter.
+
+The easiest way to configure the board is to open the serial monitor from the arduino IDE as shown in the picture <BILD>. Choose the rigt port in the menue  TOOLS / Port. Then you can open a serial monitor if you choose TOOLS / Serial Monitor. Be sure, that you configure the monitor to 9600 bit/sec. 
+Push the reset-button on the Node. Then hopefully a message will appear on the Serial Monitor. You have 10 seconds to press "C" for configure and >ENTER>. Then you can copy / paste the DevEUI, APPEUI and AppKey from TheThingsNetwork Console. Take advice that you use LSB for DevEUi and DevAPP and MSB for AppKey as shown in the picture.
+
+<BILD>
 
 
-# Visualize in cayenne
+
+# Visualize in cayenne 
 TBD
 
-Of course you need an account in cayenne.mydevices.com. For visualize you only need the DEVEUI of the Device. 
+Of course you need an account in cayenne.mydevices.com. For visualize you only need the DEVEUI of the Device.
 Steps for register your device
 
 * click "Add new..."
@@ -34,13 +59,13 @@ Steps for register your device
 * Choose "LoRa"
 * Choose "The Things Network"
 * Choose "Cayenne LPP"
- 
+
 ![JT-P2](https://github.com/jossiTech/TTN-Node-P2/blob/master/images/Cayenne_settings.JPG)
 
 In the settings page..
 * choose a name for the device
 * Give the DeviceEUI (you find it in the TTN-Console under the Device overview)
-* Click "Add Device" 
+* Click "Add Device"
 
 Then be patient. When the first data drops in, the fields get visible and the values refresh.
 
@@ -55,5 +80,5 @@ This is a screenshoot of a Grafana Dahboard monitoring 4 diffrent Temperatures.
 
 ***
 To achieve this I have installed Node Red, InfluxDB and Grafana in Docker Containers.
-Please give me a hint, if you´re interested in a Lab Story how to realize this….
+A good how-to Guide can be found here: XXXXXXXXXXXXXXXXXXXXXXXXXx
 ***
