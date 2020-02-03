@@ -36,7 +36,9 @@ Normal Operatin: Put the 3 Switches form S1 (right) to "On", and the 3 Switches 
 # Configure the Node 
 
 create a device in "The Things Netowork"-Console. Use OTAA, not ABP. 
-<BILDER>
+
+![JT-P4](https://github.com/jossiTech/TTN-Node-P4/blob/master/images/OTTA-Config.JPG)
+
 Then confiugure to use cayenne-LPP dataformat. This is the format the node will send, it is much easier to process the data in this format.
 <BILD>
 open the enclosure of the node with the 2 screws (without this the FTDI-Adapter will not fit). Use a FTDI-Connector to configure DevEUI, APPEUI and APPkey in the Node. It is importend to tell the FTDI-Adapter to operate at 3.3V. This is usally done by a Jumper on the Adapter
