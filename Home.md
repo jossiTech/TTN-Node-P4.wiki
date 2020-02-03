@@ -18,6 +18,8 @@ The sketch is generic, the configuration of the individuell TTN-config (DevEUI, 
 
 If you open the enclosure you see the PCB with the compontents show in picture.
 
+![JT-P4](https://github.com/jossiTech/TTN-Node-P4/blob/master/images/JT-P4-Hardware.jpg)
+
 ## Power:
 Use the Micro-USB-Port for powering the node. This port is only for Power, no connection over this Port is possible.
 
