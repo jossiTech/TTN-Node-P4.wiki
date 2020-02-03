@@ -2,7 +2,7 @@
 
 (#TheThingsNetwork Node #Temperatur #Humidity #Generic Sketch #Easy configuration #Arduino #Generic Sketch #Cayenne #InfluxDB #Grafana #Node Red)
 
-### TTN-Node for precise temperature and humidity measurements, with installed firmware. ###Easy configuring### TTN-Credentials over Serial port with FTDI-Adapter###
+### TTN-Node for precise temperature and humidity measurements, with pre-installed firmware. Easy configuring of the TTN-Credentials (DevEUI, AppEUI and AppKey) over the Serial port with FTDI-Adapter###
 
 # Introduction
 
