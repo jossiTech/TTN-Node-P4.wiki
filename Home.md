@@ -4,6 +4,8 @@
 
 ### TTN-Node for precise temperature and humidity measurements, with pre-installed firmware. Easy configuring of the TTN-Credentials (DevEUI, AppEUI and AppKey) over the Serial port with FTDI-Adapter###
 
+![JT-P4](https://github.com/jossiTech/TTN-Node-P4/blob/master/images/JT-P4_open_enclosure.JPG)
+
 # Introduction
 
 I have built a TTN-Node (TheThingsNetwork) to measure temperature and humidity. The microcontroller is a ATmEGA 328P-AU and the radio for transmitting to the Network is a RFM95W. The Node comes with a suitable enclosure as you can see on the picture. You can find the Eagle-Files from the PCB  [here.](https://github.com/jossiTech/TTN-Node-P4/tree/master/Eagle-Files).
