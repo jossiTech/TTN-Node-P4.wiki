@@ -59,7 +59,7 @@ Then you can open a serial monitor if you choose TOOLS / Serial Monitor. Be sure
 
 Push the reset-button on the Node. Then hopefully a message will appear on the Serial Monitor. You have 10 seconds to press "C" for configure and >ENTER>. Then you can copy / paste the DevEUI, APPEUI and AppKey from TheThingsNetwork Console. Take advice that you use LSB for DevEUi and DevAPP and MSB for AppKey as shown in the picture.
 
-<BILD>
+![JT-P4](https://github.com/jossiTech/TTN-Node-P4/blob/master/images/JT-P4-ConfigureOTAA.JPG)
 
 
 
