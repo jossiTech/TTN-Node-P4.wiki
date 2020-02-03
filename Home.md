@@ -44,9 +44,18 @@ Then confiugure to use cayenne-LPP dataformat. This is the format the node will 
 ![JT-P4](https://github.com/jossiTech/TTN-Node-P4/blob/master/images/LPP-cayenne.JPG)
 
 open the enclosure of the node with the 2 screws (without this the FTDI-Adapter will not fit). Use a FTDI-Connector to configure DevEUI, APPEUI and APPkey in the Node. It is importend to tell the FTDI-Adapter to operate at 3.3V. This is usally done by a Jumper on the Adapter
-Then connect the FTDI-Adapter with USB to a PC and plug it on the FTDI-Adapter on the board. Use the right direction as shown in >PICTURE>. Don´t plug the USB-Power from the Node, it get´s the nessasary power from the FTDI-Adapter.
+Then connect the FTDI-Adapter with USB to a PC and plug it on the FTDI-Adapter on the board. Use the right direction as shown in Picture. Don´t plug the USB-Power from the Node, it get´s the nessasary power from the FTDI-Adapter.
 
-The easiest way to configure the board is to open the serial monitor from the arduino IDE as shown in the picture <BILD>. Choose the rigt port in the menue  TOOLS / Port. Then you can open a serial monitor if you choose TOOLS / Serial Monitor. Be sure, that you configure the monitor to 9600 bit/sec. 
+![JT-P4](https://github.com/jossiTech/TTN-Node-P4/blob/master/JT-P4-openFTDI.JPG)
+
+The easiest way to configure the board is to open the serial monitor from the arduino IDE as shown in the picture. Choose the rigt port in the menue  TOOLS / Port. 
+
+![JT-P4](https://github.com/jossiTech/TTN-Node-P4/blob/master/Arduino-SerPort.jpg)
+
+Then you can open a serial monitor if you choose TOOLS / Serial Monitor. Be sure, that you configure the monitor to 9600 bit/sec. 
+
+![JT-P4](https://github.com/jossiTech/TTN-Node-P4/blob/master/JT-P4SerMonitor.JPG)
+
 Push the reset-button on the Node. Then hopefully a message will appear on the Serial Monitor. You have 10 seconds to press "C" for configure and >ENTER>. Then you can copy / paste the DevEUI, APPEUI and AppKey from TheThingsNetwork Console. Take advice that you use LSB for DevEUi and DevAPP and MSB for AppKey as shown in the picture.
 
 <BILD>
