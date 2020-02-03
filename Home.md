@@ -61,7 +61,7 @@ Push the reset-button on the Node. Then hopefully a message will appear on the S
 
 ![JT-P4](https://github.com/jossiTech/TTN-Node-P4/blob/master/images/JT-P4-ConfigureOTAA.JPG)
 
-
+![JT-P4](https://github.com/jossiTech/TTN-Node-P4/blob/master/images/TTN-Data.JPG)
 
 # Visualize in cayenne 
 TBD
