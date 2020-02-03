@@ -10,9 +10,6 @@ I have written a Arduino-Sketch for the node with sends the temperature and humi
 The sketch is generic, the configuration of the individuell TTN-config (DevEUI, AppEUI, AppKey) is quit simple by connecting the Node with an FTDI-Adapter to the PC.
 
 
-# The Arduino Sketch / the Arduino IDE #
-TBD: Sketch-Description
-
 # The Hardware 
 
 If you open the enclosure you see the PCB with the compontents show in picture xxxx.
