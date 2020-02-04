@@ -1,7 +1,7 @@
 # This is still DRAFT!! 
 # LoRaWAN The Things Network Node TTN (easy to config)
 
-(#TheThingsNetwork Node #Temperatur #Humidity #Generic Sketch #Easy configuration #Arduino #Generic Sketch #Cayenne #InfluxDB #Grafana #Node Red)
+(#TheThingsNetwork Node #Temperatur #Humidity #DHT22 #Generic Sketch #Easy configuration #Arduino #Cayenne #InfluxDB #Grafana #Node Red)
 
 ### TTN-Node for precise temperature and humidity measurements, with pre-installed firmware. Easy configuring of the TTN-Credentials (DevEUI, AppEUI and AppKey) over the Serial port with FTDI-Adapter###
 
@@ -9,24 +9,25 @@
 
 # Introduction
 
-I have built a TTN-Node (TheThingsNetwork) to measure temperature and humidity. The microcontroller is a ATmEGA 328P-AU and the radio for transmitting to the Network is a RFM95W. The Node comes with a suitable enclosure as you can see on the picture. You can find the Eagle-Files from the PCB  [here.](https://github.com/jossiTech/TTN-Node-P4/tree/master/Eagle-files).
+I have built a TTN-Node (TheThingsNetwork-Node) to measure temperature and humidity with a precise DHT22-Sensor. The used microcontroller is a ATmEGA 328P-AU and the LoRa-Transceiver for transmitting to the Network is a RFM95W. The Node comes with a suitable enclosure as you can see in the picture. 
 
 I have written a Arduino-Sketch for the node with sends the temperature and humidity to the Things Network in Cayenne-Format, so you can easily continuy to process the values, e.g visualisation in Grafana.
 The sketch is generic, the configuration of the individuell TTN-config (DevEUI, AppEUI, AppKey) is quit simple by connecting the Node with an FTDI-Adapter to the PC.
 
 
 # The Hardware 
+The Board was desined with Autodesk Eagle, you find the Eagle-files [here.](https://github.com/jossiTech/TTN-Node-P4/tree/master/Eagle-files), also a PDF from the Schematic and the board-layout.
 
-If you open the enclosure you see the PCB with the compontents show in picture.
+If you open the enclosure you see the PCB with the compontents show in the picture.
 
 ![JT-P4](https://github.com/jossiTech/TTN-Node-P4/blob/master/images/JT-P4-Hardware.jpg)
 
 ## Power:
-Use the Micro-USB-Port for powering the node. This port is only for Power, no connection over this Port is possible.
+Use the Micro-USB-Port for powering the node. This port is only for Power, no connection to the microcontroller over this Port is possible, use instead the FTDI-Port.
 
 ## FTDI-Port: 
-If you want use the build-in firmware and want to configure your TTN-Data, you must use an FTDI-Adapter (USB to serial) and connect it to the FTDI-Port as shown in picture xxxx
-(link to buy); for configuring or upload new sketch (Arudino Duelmilanavo 328p)
+If you want use the build-in firmware and want to configure your TTN-Node with the creadentials (DevEUI, AppEUI and AppKey), you must use an FTDI-Adapter (USB to serial) and connect it to the FTDI-Port as shown in the picture; for configuring or upload a own sketch (boardsetting in Arduino IDE: "Arudino Duelmilanavo 328p"). If you don´t own a FTDI-Adapter, you can buy one for less money. Just google for it. 
+Important: Use one, which you can configure to use 3.3V and use this setting when connecting to the TTN-Node.
 
 ## ISCP-Port:
 If you want to burn another bootloader you find a ISCP-Port on the PCB. If you use the ISCP-Port you first must change the default setting of the two DIP-Switches.
