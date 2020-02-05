@@ -3,7 +3,7 @@
 
 (#TheThingsNetwork Node #Temperatur #Humidity #DHT22 #Generic Sketch #Easy configuration #Arduino #Cayenne #InfluxDB #Grafana #Node Red)
 
-### TTN-Node for precise temperature and humidity measurements, with pre-installed firmware. Easy configuring of the TTN-Credentials (DevEUI, AppEUI and AppKey) over the Serial port with FTDI-Adapter###
+### TTN-Node for precise temperature and humidity measurements, with pre-installed firmware. Easy configuring of the TTN-Credentials (DevEUI, AppEUI and AppKey) over PC-USB with FTDI-Adapter###
 
 ![JT-P4](https://github.com/jossiTech/TTN-Node-P4/blob/master/images/JT-P4_open_enclosure.JPG)
 
