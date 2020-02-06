@@ -66,10 +66,12 @@ Push the reset-button on the Node. Then hopefully a message will appear on the S
 ![JT-P4](https://github.com/jossiTech/TTN-Node-P4/blob/master/images/TTN-Data.JPG)
 
 # Visualize in cayenne 
-TBD
 
-Of course you need an account in cayenne.mydevices.com. For visualize you only need the DEVEUI of the Device.
-Steps for register your device
+You can easily visualize your data in "myDevices Cayenne". Of course you need an account in [Cayenne](cayenne.mydevices.com). For visualize you only need the DEVEUI of the Device.
+As a prerequisite you must add the "mydevices-Integration" in the TTN-Console. There is a tab "Integrations" in the Applications section. There you must choose "MyDevices." In the field "access-key" choose "default key".
+ >>BILD>>
+
+Steps for register your device in the myDevices Cayenne Dashboard:
 
 * click "Add new..."
 * Choose "Device/Widget"
@@ -97,5 +99,5 @@ This is a screenshoot of a Grafana Dahboard monitoring 4 diffrent Temperatures.
 
 ***
 To achieve this I have installed Node Red, InfluxDB and Grafana in Docker Containers.
-A good how-to Guide can be found here: XXXXXXXXXXXXXXXXXXXXXXXXXx
+A good how-to Guide can be found here: LINK einfügen
 ***
