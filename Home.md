@@ -1,4 +1,4 @@
-# This is still DRAFT!! 
+# TTN-Node JT-P4     This is still DRAFT!! 
 # LoRaWAN The Things Network Node TTN (easy to config)
 
 (#TheThingsNetwork Node #Temperatur #Humidity #DHT22 #Generic Sketch #Easy configuration #Arduino #Cayenne #InfluxDB #Grafana #Node Red)
