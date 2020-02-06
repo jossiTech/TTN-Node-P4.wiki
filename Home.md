@@ -69,7 +69,8 @@ Push the reset-button on the Node. Then hopefully a message will appear on the S
 
 You can easily visualize your data in "myDevices Cayenne". Of course you need an account in [Cayenne](cayenne.mydevices.com). For visualize you only need the DEVEUI of the Device.
 As a prerequisite you must add the "mydevices-Integration" in the TTN-Console. There is a tab "Integrations" in the Applications section. There you must choose "MyDevices." In the field "access-key" choose "default key".
- >>BILD>>
+
+![JT-P4](https://github.com/jossiTech/TTN-Node-P4/blob/master/images/TTN-myDevices-Integration.JPG)
 
 Steps for register your device in the myDevices Cayenne Dashboard:
 
