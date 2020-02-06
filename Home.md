@@ -40,7 +40,7 @@ Normal Operatin: Put the 3 Switches form S1 (right) to "On", and the 3 Switches 
 
 create a device in "The Things Netowork"-Console. Use OTAA, not ABP. 
 
-![JT-P4](https://github.com/jossiTech/TTN-Node-P4/blob/master/images/JT-P4-ConfigureOTAA.JPG)
+![JT-P4](https://github.com/jossiTech/TTN-Node-P4/blob/master/images/OTTA-Config.JPG)
 
 Then confiugure to use cayenne-LPP dataformat. This is the format the node will send, it is much easier to process the data in this format.
 
