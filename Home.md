@@ -1,4 +1,4 @@
-# TTN-Node JT-P4     This is still DRAFT!! 
+# TTN-Node P4     This is still DRAFT!! 
 # LoRaWAN The Things Network Node TTN (easy to config)
 
 (#TheThingsNetwork Node #Temperatur #Humidity #DHT22 #Generic Sketch #Easy configuration #Arduino #Cayenne #InfluxDB #Grafana #Node Red)
@@ -13,7 +13,6 @@ I have built a TTN-Node (TheThingsNetwork-Node) to measure temperature and humid
 
 I have written a Arduino-Sketch for the node with sends the temperature and humidity to the Things Network in Cayenne-Format, so you can easily continuy to process the values, e.g visualisation in Grafana.
 The sketch is generic, the configuration of the individuell TTN-config (DevEUI, AppEUI, AppKey) is quit simple by connecting the Node with an FTDI-Adapter to the PC.
-
 
 # The Hardware 
 The Board was desined with Autodesk Eagle, you find the Eagle-files [here.](https://github.com/jossiTech/TTN-Node-P4/tree/master/Eagle-files), also a PDF from the Schematic and the board-layout.
