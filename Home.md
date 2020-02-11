@@ -47,7 +47,7 @@ Then confiugure to use cayenne-LPP dataformat. This is the format the node will 
 ![JT-P4](https://github.com/jossiTech/TTN-Node-P4/blob/master/images/LPP-cayenne.JPG)
 
 Open the enclosure of the node with the 2 screws (without this the FTDI-Adapter will not fit). Use a FTDI-Connector to configure DevEUI, APPEUI and APPkey in the Node. It is important to tell the FTDI-Adapter to operate at 3.3V. This is usally done by a Jumper on the Adapter.
-Then connect the FTDI-Adapter with USB to a PC and plug it on the FTDI-Adapter on the board. Use the right direction as shown in the picture. Don´t plug the USB-Power from the Node, it get´s the nessasary power from the FTDI-Adapter.
+Then connect the FTDI-Adapter with USB to a PC and plug it on the FTDI-Adapter on the board. Use the right direction as shown in the picture. Don´t plug the USB-Power from the Node, it get´s the necessary power from the FTDI-Adapter.
 
 ![JT-P4](https://github.com/jossiTech/TTN-Node-P4/blob/master/images/JT-P4-openFTDI.JPG)
 
