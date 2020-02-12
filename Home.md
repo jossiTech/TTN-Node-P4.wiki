@@ -27,7 +27,7 @@ If you open the enclosure you see the PCB with the compontents shown in the pict
 Use the Micro-USB-Port for powering the node. This port is only for power, no connection to the microcontroller over this port is possible, use instead the FTDI-Port.
 
 ## FTDI-Port: 
-If you want to use the build-in firmware and want to configure your TTN-Node with the credentials (DevEUI, AppEUI and AppKey), you must use an FTDI-Adapter (USB to serial) and connect it to the FTDI-Port as shown in the picture; for configuring or upload an own sketch (boardsetting in Arduino IDE: "Arudino Duelmilanavo 328p"). If you don´t own a FTDI-Adapter, you can buy one for less money. Just google for it. 
+If you want to use the build-in firmware and want to configure your TTN-Node with the credentials (DevEUI, AppEUI and AppKey), you must use an FTDI-Adapter (USB to serial) and connect it to the FTDI-Port as shown in the picture. You can use the build in Serial Monitor from the Arduino IDE (boardsetting in Arduino IDE: "Arudino Duelmilanavo 328p"). If you don´t own a FTDI-Adapter, you can buy one for less money. Just google for it. 
 Important: Use one which you can configure to use 3.3V and use this setting when connecting to the TTN-Node.
 
 ## ISCP-Port:
